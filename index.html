@@ -359,11 +359,11 @@ html:not(.go) .hero{--sd:1900ms}
 .vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .vcard figcaption{margin-top:12px;font-weight:600}
 .rgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px;margin-top:40px}
-.rev{margin:0;padding:26px;border-radius:18px;border:1px solid var(--line);background:var(--glass);display:flex;flex-direction:column;gap:18px}
-.rev blockquote{margin:0;font-size:18px;line-height:1.7}
-.rev blockquote::before{content:"“";display:block;font:900 64px/0.6 Alexandria,sans-serif;color:var(--tint);margin-bottom:10px}
-.rev figcaption b{display:block}
-.rev figcaption span{color:var(--mute);font-size:14px}
+.rvw{margin:0;padding:26px;border-radius:18px;border:1px solid var(--line);background:var(--glass);display:flex;flex-direction:column;gap:18px}
+.rvw blockquote{margin:0;font-size:18px;line-height:1.7}
+.rvw blockquote::before{content:"“";display:block;font:900 64px/0.6 Alexandria,sans-serif;color:var(--tint);margin-bottom:10px}
+.rvw figcaption b{display:block}
+.rvw figcaption span{color:var(--mute);font-size:14px}
 </style>
 <section class="vids" id="videos" data-c="#ff5b3a" hidden>
   <div class="wrap"><div class="vh"><h2 class="split" data-t="vidT">فيديوهات</h2><p class="rv" data-t="vidSub">مونتاج وأنيميشن على Premiere، بفويس أوفر.</p></div><div class="vgrid" id="vgrid"></div></div>
@@ -635,7 +635,7 @@ const render=()=>{
  $('#videos').hidden=!VIDEOS.length;
  $('#vgrid').innerHTML=VIDEOS.map((v,j)=>`<figure class="vcard rv" style="--d:${j%3}"><button class="vbox" type="button" data-yt="${esc(v[0])}" aria-label="${T.play[i]}: ${esc(v[1+i])}"><img src="https://i.ytimg.com/vi/${encodeURIComponent(v[0])}/hqdefault.jpg" alt="" loading="lazy"><i>${ico('i-pl')}</i></button><figcaption>${esc(v[1+i])}</figcaption></figure>`).join('');
  $('#reviews').hidden=!REVIEWS.length;
- $('#rgrid').innerHTML=REVIEWS.map((r,j)=>`<figure class="rev rv" style="--d:${j%3}"><blockquote>${esc(r[3+i]||r[3])}</blockquote><figcaption><b>${esc(r[0])}</b><span>${esc(r[1+i])}</span></figcaption></figure>`).join('');
+ $('#rgrid').innerHTML=REVIEWS.map((r,j)=>`<figure class="rvw rv" style="--d:${j%3}"><blockquote>${esc(r[3+i]||r[3])}</blockquote><figcaption><b>${esc(r[0])}</b><span>${esc(r[1+i])}</span></figcaption></figure>`).join('');
  const tiles=[['i-wa','#25d366',T.wa[i],D.phoneShow,wa(MSG.gen[i]),D.phoneShow,true],['i-ph','#f6f1e9',T.call[i],D.phoneShow,`tel:+${D.phone}`,`+${D.phone}`,false],['i-ml','#ff9a5b',T.mail[i],D.email,`mailto:${D.email}`,D.email,false],['i-ig','#ff5a9e',T.ig[i],'@'+D.insta,`https://www.instagram.com/${D.insta}/`,D.insta,true]];
  $('#tiles').innerHTML=tiles.map((t,j)=>`<div class="tile rv" style="--tc:${t[1]};--d:${j}"><span class="ic">${ico(t[0])}</span><a class="go" href="${esc(t[4])}"${t[6]?' target="_blank" rel="noopener"':''}><b>${esc(t[2])}</b></a><span class="v">${esc(t[3])}</span><button class="cp" type="button" data-cp="${esc(t[5])}">${T.copy[i]}</button></div>`).join('');
  $$('#projects .split').forEach(split);
