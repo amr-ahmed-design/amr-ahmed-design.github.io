@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عمرو أحمد | السيرة الذاتية</title>
+<meta name="description" content="السيرة الذاتية لعمرو أحمد، مصمم جرافيك ومونتير فيديو من المنصورة، مصر.">
+<link rel="canonical" href="https://amr-ahmed-design.github.io/cv.html">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://amr-ahmed-design.github.io/cv.html">
+<meta property="og:title" content="عمرو أحمد | السيرة الذاتية">
+<meta property="og:description" content="مصمم جرافيك ومونتير فيديو من المنصورة، مصر.">
+<meta property="og:image" content="https://amr-ahmed-design.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@500;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  work: a clean, exact CV that a hiring manager reads in thirty seconds
+   IDEA   the same film-slate identity as the portfolio, printed on white paper
+   PICTURE his portrait in the sidebar and a QR that opens the portfolio
+   COLOUR paper white, ink #141210, one ember accent #d8342b; screen sits on the night ground
+   TYPE   Alexandria for headings, IBM Plex Sans Arabic for text
+   LAYOUT A4: sidebar a third wide, main column for experience; phone: one column */
+:root{--ink:#141210;--mute:#5d5750;--line:#e4dfd8;--ac:#d8342b;--side:#f4f0ea}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:#0a0908;color:var(--ink);font:15px/1.6 "IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Alexandria,"IBM Plex Sans Arabic",sans-serif;margin:0;line-height:1.15}
+a{color:inherit}
+.bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding:12px max(4vw,14px);background:rgba(10,9,8,.9);backdrop-filter:blur(10px);border-bottom:1px solid rgba(246,241,233,.12)}
+.bar a,.bar button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid rgba(246,241,233,.2);background:rgba(246,241,233,.06);color:#f6f1e9;font:600 15px/1 "IBM Plex Sans Arabic",sans-serif;text-decoration:none;cursor:pointer;transition:background .3s,border-color .3s,transform .3s}
+.bar a:hover,.bar button:hover{border-color:#ff5b3a}
+.bar button:active,.bar a:active{transform:scale(.96)}
+.bar .pri{background:#f6f1e9;color:#0a0908;border-color:#f6f1e9}
+.bar .grp{display:flex;gap:10px;flex-wrap:wrap}
+.hint{color:#aaa298;font-size:13px;text-align:center;padding:14px 16px 0;margin:0}
+.sheet{width:210mm;min-height:297mm;margin:22px auto 40px;background:#fff;box-shadow:0 30px 80px -30px rgba(0,0,0,.9);display:grid;grid-template-columns:66mm minmax(0,1fr)}
+.sheet[hidden]{display:none}
+.side{background:var(--side);padding:12mm 8mm 10mm}
+.main{padding:12mm 11mm 10mm}
+.ph{position:relative;padding:6px;border-radius:10px;background:#151311;margin-bottom:16px}
+.clap{height:26px;position:relative;margin-bottom:6px;direction:ltr}
+.clap span{position:absolute;left:0;right:0;height:11px;border-radius:3px;background:repeating-linear-gradient(-55deg,#f6f1e9 0 9px,#0f0e0c 9px 18px)}
+.clap span:first-child{top:0;transform:rotate(-12deg);transform-origin:3% 100%}
+.clap span:last-child{bottom:0}
+.ph img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 22%;border-radius:6px}
+.sh{font:700 12.5px/1.2 Alexandria,sans-serif;color:var(--ac);margin:18px 0 8px;display:flex;align-items:center;gap:8px}
+.sh::after{content:"";flex:1;height:1px;background:#ddd5cb}
+.cl{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:13px}
+.cl b{display:block;font-size:11px;color:var(--mute);font-weight:500}
+.cl a{text-decoration:none;direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+.tags{display:flex;flex-wrap:wrap;gap:5px}
+.tags span{font-size:11.5px;padding:2px 9px;border-radius:999px;background:#fff;border:1px solid #ddd5cb}
+.kv{list-style:none;margin:0;padding:0;font-size:12.5px;display:grid;gap:6px}
+.kv b{font-weight:600}
+.qrw{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:11.5px;color:var(--mute)}
+.qr{width:24mm;height:24mm;flex:none;border-radius:4px}
+.nm{font-size:34px;font-weight:800;letter-spacing:-.02em}
+.rl{display:flex;align-items:center;gap:10px;font:500 16px/1.3 Alexandria,sans-serif;margin-top:8px}
+.rl i{width:7px;height:7px;background:var(--ac);transform:rotate(45deg)}
+.sum{margin:12px 0 0;font-size:13.5px;color:#2b2723}
+.mh{font:700 14px/1.2 Alexandria,sans-serif;margin:20px 0 6px;padding-bottom:6px;border-bottom:2px solid var(--ink);display:flex;justify-content:space-between;align-items:end}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}
+.it:last-child{border-bottom:0}
+.it h3{font:600 13.5px/1.35 "IBM Plex Sans Arabic",sans-serif}
+.it time{color:var(--mute);font-size:12px;white-space:nowrap}
+.it p{grid-column:1/-1;margin:0;color:#3a3530;font-size:12.5px;line-height:1.55}
+.acts{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 16px;font-size:12px;color:#3a3530}
+.acts li{position:relative;padding-inline-start:12px}
+.acts li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:5px;height:5px;background:var(--ac);transform:rotate(45deg)}
+.work{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.work span{font-size:12px;padding:3px 10px;border-radius:6px;background:var(--side)}
+.foot{margin-top:14px;font-size:11.5px;color:var(--mute)}
+.foot a{text-decoration:none;font-weight:600;color:var(--ink);direction:ltr;unicode-bidi:isolate}
+[lang=en] body,.sheet[lang=en]{line-height:1.5}
+@media (max-width:860px){
+ .sheet{width:auto;min-height:0;margin:16px max(3vw,10px) 30px;grid-template-columns:minmax(0,1fr)}
+ .side{padding:22px 18px;display:grid;grid-template-columns:120px minmax(0,1fr);gap:0 18px;align-items:start}
+ .side .ph{grid-row:span 3}
+ .side .rest{grid-column:1/-1}
+ .main{padding:22px 18px}
+ .acts{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:420px){.side{grid-template-columns:96px minmax(0,1fr)}.nm{font-size:28px}}
+@media print{
+ @page{size:A4;margin:0}
+ body{background:#fff}
+ .bar,.hint{display:none}
+ .sheet{margin:0;box-shadow:none;width:210mm;min-height:297mm;grid-template-columns:66mm minmax(0,1fr)}
+ .side{display:block;padding:12mm 8mm 10mm;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .ph,.clap span,.tags span,.work span,.sh,.acts li::before,.rl i{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .main{padding:10mm 10mm 8mm}
+ .side{padding:10mm 7mm 8mm}
+ .acts{grid-template-columns:repeat(2,minmax(0,1fr));font-size:10.5px;gap:3px 14px;line-height:1.4}
+ .nm{font-size:29px}.rl{font-size:14px;margin-top:5px}
+ .sum{font-size:11.5px;line-height:1.5;margin-top:8px}
+ .mh{font-size:12.5px;margin:12px 0 2px;padding-bottom:4px}
+ .it{padding:4.5px 0;font-size:11.5px;line-height:1.4}
+ .it h3{font-size:12px;line-height:1.3}.it time{font-size:10.5px}
+ .it p{font-size:10.8px;line-height:1.45}
+ .work span{font-size:10.5px;padding:2px 8px}.foot{font-size:10.5px;margin-top:8px}
+ .sh{margin:13px 0 6px;font-size:11.5px}.cl{font-size:11.5px;gap:5px}.cl b{font-size:10px}
+ .tags span{font-size:10.5px}.kv{font-size:11px}.qrw{margin-top:12px;font-size:10.5px}.qr{width:21mm;height:21mm}
+ .ph{margin-bottom:10px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a href="./" id="back">→ البورتفوليو</a>
+  <div class="grp">
+    <button type="button" id="lang">English</button>
+    <button type="button" class="pri" id="print">حفظ PDF / طباعة</button>
+  </div>
+</div>
+<p class="hint" id="hint">لحفظها PDF: اضغط «حفظ PDF / طباعة»، ثم اختر «Save as PDF» كوجهة للطباعة.</p>
+
+<article class="sheet" lang="ar" dir="rtl" id="cv-ar">
+  <aside class="side">
+    <div class="ph"><div class="clap" aria-hidden="true"><span></span><span></span></div><img src="img/amr.webp" alt="عمرو أحمد"></div>
+    <div>
+      <h2 class="sh">التواصل</h2>
+      <ul class="cl">
+        <li><b>الهاتف وواتساب</b><a href="https://wa.me/201066995542">+20 106 699 5542</a></li>
+        <li><b>البريد الإلكتروني</b><a href="mailto:amrw2076@gmail.com">amrw2076@gmail.com</a></li>
+        <li><b>إنستجرام</b><a href="https://www.instagram.com/amr_ahmed_345/">@amr_ahmed_345</a></li>
+        <li><b>البورتفوليو</b><a href="https://amr-ahmed-design.github.io/">amr-ahmed-design.github.io</a></li>
+        <li><b>المدينة</b>المنصورة، الدقهلية، مصر</li>
+      </ul>
+    </div>
+    <div class="rest">
+      <h2 class="sh">البرامج</h2>
+      <div class="tags"><span>Photoshop</span><span>Illustrator</span><span>InDesign</span><span>Premiere</span><span>Canva</span><span>ElevenLabs</span></div>
+      <h2 class="sh">أدوات مساعدة</h2>
+      <div class="tags"><span>ChatGPT</span><span>Claude</span><span>Midjourney</span><span>Higgsfield</span></div>
+      <h2 class="sh">اللغات</h2>
+      <ul class="kv"><li><b>العربية</b>، اللغة الأم</li><li><b>الإنجليزية</b>، مستوى B2</li></ul>
+      <h2 class="sh">الإتاحة</h2>
+      <ul class="kv"><li>متاح فورًا، في أي مكان داخل مصر أو عن بُعد.</li></ul>
+      <div class="qrw"><svg class="qr" viewBox="0 0 37 37" shape-rendering="crispEdges" aria-hidden="true"><rect width="37" height="37" fill="#fff"/><path d="M2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM31 2h1v1h-1zM32 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM2 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM16 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM34 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM17 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM34 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM23 5h1v1h-1zM25 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM34 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM17 6h1v1h-1zM19 6h1v1h-1zM21 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM34 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM17 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM28 7h1v1h-1zM34 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM33 8h1v1h-1zM34 8h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM34 10h1v1h-1zM2 11h1v1h-1zM4 11h1v1h-1zM10 11h1v1h-1zM13 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM22 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM33 11h1v1h-1zM34 11h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM8 12h1v1h-1zM11 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM32 12h1v1h-1zM34 12h1v1h-1zM4 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM30 13h1v1h-1zM31 13h1v1h-1zM33 13h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM15 14h1v1h-1zM17 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM28 14h1v1h-1zM31 14h1v1h-1zM33 14h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM12 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM28 15h1v1h-1zM30 15h1v1h-1zM33 15h1v1h-1zM34 15h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM7 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM14 16h1v1h-1zM18 16h1v1h-1zM22 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM33 16h1v1h-1zM2 17h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM6 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM19 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM33 17h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM26 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM33 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM17 19h1v1h-1zM20 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM33 19h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM11 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM22 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM32 20h1v1h-1zM34 20h1v1h-1zM2 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM9 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM19 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM28 21h1v1h-1zM29 21h1v1h-1zM34 21h1v1h-1zM2 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM12 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM29 22h1v1h-1zM33 22h1v1h-1zM34 22h1v1h-1zM3 23h1v1h-1zM5 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM27 23h1v1h-1zM28 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM33 23h1v1h-1zM34 23h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM22 24h1v1h-1zM24 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM34 24h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM6 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM16 25h1v1h-1zM20 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM14 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM31 26h1v1h-1zM34 26h1v1h-1zM10 27h1v1h-1zM13 27h1v1h-1zM19 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM26 27h1v1h-1zM30 27h1v1h-1zM31 27h1v1h-1zM34 27h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM26 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM32 28h1v1h-1zM33 28h1v1h-1zM2 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM15 29h1v1h-1zM18 29h1v1h-1zM19 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM26 29h1v1h-1zM30 29h1v1h-1zM34 29h1v1h-1zM2 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM6 30h1v1h-1zM8 30h1v1h-1zM12 30h1v1h-1zM13 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM18 30h1v1h-1zM19 30h1v1h-1zM24 30h1v1h-1zM26 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM31 30h1v1h-1zM34 30h1v1h-1zM2 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM6 31h1v1h-1zM8 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM14 31h1v1h-1zM15 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM23 31h1v1h-1zM25 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM31 31h1v1h-1zM33 31h1v1h-1zM2 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM13 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM18 32h1v1h-1zM20 32h1v1h-1zM25 32h1v1h-1zM30 32h1v1h-1zM32 32h1v1h-1zM34 32h1v1h-1zM2 33h1v1h-1zM8 33h1v1h-1zM10 33h1v1h-1zM11 33h1v1h-1zM12 33h1v1h-1zM14 33h1v1h-1zM18 33h1v1h-1zM20 33h1v1h-1zM23 33h1v1h-1zM24 33h1v1h-1zM25 33h1v1h-1zM26 33h1v1h-1zM28 33h1v1h-1zM2 34h1v1h-1zM3 34h1v1h-1zM4 34h1v1h-1zM5 34h1v1h-1zM6 34h1v1h-1zM7 34h1v1h-1zM8 34h1v1h-1zM12 34h1v1h-1zM13 34h1v1h-1zM14 34h1v1h-1zM16 34h1v1h-1zM18 34h1v1h-1zM19 34h1v1h-1zM23 34h1v1h-1zM24 34h1v1h-1zM26 34h1v1h-1zM27 34h1v1h-1zM30 34h1v1h-1zM31 34h1v1h-1zM33 34h1v1h-1z" fill="#141210"/></svg><span>امسح الكود لمشاهدة الأعمال.</span></div>
+    </div>
+  </aside>
+  <main class="main">
+    <h1 class="nm">عمرو أحمد حامد</h1>
+    <div class="rl">مصمم جرافيك<i></i>مونتير فيديو</div>
+    <p class="sum">مصمم جرافيك ومونتير فيديو من المنصورة، يعمل في التصميم منذ عام 2020. يصمم إعلانات السوشيال ميديا، والبوسترات، وأغلفة الكتب، وثامبنيلز يوتيوب، ويدير تصميمات 3 إلى 5 براندات أو عملاء في الوقت نفسه. يعمل حاليًا مسؤولًا عن الدعاية والإعلان والميديا في توكيلات محمد فكري.</p>
+
+    <h2 class="mh">الخبرة</h2>
+    <div class="it"><h3>مسؤول الدعاية والإعلان والميديا، توكيلات محمد فكري</h3><time>حاليًا</time><p>شركة تكييفات وفلاتر مياه في المنصورة. تصميم إعلانات السوشيال ميديا لبراندات منها Haier و Iceberg، وعمل الفيديو الدعائي للشركة.</p></div>
+    <div class="it"><h3>مسؤول الميديا، حملة «بشبابها»</h3><time>2025</time></div>
+    <div class="it"><h3>مصمم جرافيك</h3><time>منذ 2020</time><p>بوسترات وبنرات وأغلفة كتب ومذكرات وثامبنيلز يوتيوب لمدرسين ومراكز تعليمية ومطابع وشركات وصفحات وقنوات سوشيال ميديا، وتجهيز ملفات الطباعة والتغليف بما فيها ملفات الدَّاي لاين.</p></div>
+    <div class="it"><h3>مدرب دورة تصميم جرافيك</h3><time>2023</time><p>دورة مدتها شهر لأكثر من 150 طالبًا.</p></div>
+    <div class="it"><h3>التسويق والإعلان</h3><time>حوالي 4 سنوات</time><p>العمل في شركة تسويق وإعلان، ومنها الإعلانات الممولة على فيسبوك.</p></div>
+
+    <h2 class="mh">القيادة الطلابية</h2>
+    <div class="it"><h3>رئيس اتحاد طلاب جامعة سمنود التكنولوجية</h3><time>2022 – 2026</time><p>بدأ أمينًا للجنة العلمية التكنولوجية. تولّى تنظيم حفل تخرج دفعته بالكامل، وكان ضمن فريق تنظيم أول «أسبوع شباب الجامعات التكنولوجية».</p></div>
+
+    <h2 class="mh">التعليم</h2>
+    <div class="it"><h3>جامعة سمنود التكنولوجية، كلية تكنولوجيا الصناعة والطاقة</h3><time>2026</time><p>تخصص تشغيل وصيانة ماكينات الغزل والنسيج. أول دفعة تتخرج، في 30 يوليو 2026.</p></div>
+    <div class="it"><h3>الأكاديمية الوطنية للتدريب، برنامج تدريب رؤساء اتحادات الطلاب</h3><time>2023</time></div>
+
+    <h2 class="mh">أنشطة وبرامج</h2>
+    <ul class="acts">
+      <li>عضو Enactus STU (2025)</li>
+      <li>لجنة تنظيم Hult Prize OnCampus في STU (2024/25)</li>
+      <li>NASA Space Apps Challenge (2024)</li>
+      <li>منتدى وتدريب قادة اتحادات الطلاب، معهد إعداد القادة (2025)</li>
+      <li>معسكر E-Club «من الفكرة إلى الشركة الناشئة» (2025)</li>
+      <li>برنامج «مسار»، مكتبة الإسكندرية وحياة كريمة (2024)</li>
+      <li>برنامج «مشواري»، اليونيسف ووزارة الشباب (2023)</li>
+      <li>STU Got Talent (2022)</li>
+    </ul>
+
+    <h2 class="mh">نماذج من الأعمال</h2>
+    <div class="work"><span>ثامبنيلز أفلام وثائقية</span><span>إعلانات تكييفات</span><span>Bee Crepe</span><span>تهاني عيد الأضحى لعملاء</span><span>بوسترات مدرسين</span><span>أغلفة كتب ومذكرات</span><span>أسبوع ريادة الأعمال العالمي</span></div>
+    <p class="foot">الأعمال كاملة على: <a href="https://amr-ahmed-design.github.io/">amr-ahmed-design.github.io</a></p>
+  </main>
+</article>
+
+<article class="sheet" lang="en" dir="ltr" id="cv-en" hidden>
+  <aside class="side">
+    <div class="ph"><div class="clap" aria-hidden="true"><span></span><span></span></div><img src="img/amr.webp" alt="Amr Ahmed"></div>
+    <div>
+      <h2 class="sh">Contact</h2>
+      <ul class="cl">
+        <li><b>Phone and WhatsApp</b><a href="https://wa.me/201066995542">+20 106 699 5542</a></li>
+        <li><b>Email</b><a href="mailto:amrw2076@gmail.com">amrw2076@gmail.com</a></li>
+        <li><b>Instagram</b><a href="https://www.instagram.com/amr_ahmed_345/">@amr_ahmed_345</a></li>
+        <li><b>Portfolio</b><a href="https://amr-ahmed-design.github.io/">amr-ahmed-design.github.io</a></li>
+        <li><b>Location</b>Mansoura, Dakahlia, Egypt</li>
+      </ul>
+    </div>
+    <div class="rest">
+      <h2 class="sh">Software</h2>
+      <div class="tags"><span>Photoshop</span><span>Illustrator</span><span>InDesign</span><span>Premiere</span><span>Canva</span><span>ElevenLabs</span></div>
+      <h2 class="sh">Assistive tools</h2>
+      <div class="tags"><span>ChatGPT</span><span>Claude</span><span>Midjourney</span><span>Higgsfield</span></div>
+      <h2 class="sh">Languages</h2>
+      <ul class="kv"><li><b>Arabic</b>, native</li><li><b>English</b>, B2</li></ul>
+      <h2 class="sh">Availability</h2>
+      <ul class="kv"><li>Available now, anywhere in Egypt or remotely.</li></ul>
+      <div class="qrw"><svg class="qr" viewBox="0 0 37 37" shape-rendering="crispEdges" aria-hidden="true"><rect width="37" height="37" fill="#fff"/><path d="M2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM15 2h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM24 2h1v1h-1zM25 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM31 2h1v1h-1zM32 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM2 3h1v1h-1zM8 3h1v1h-1zM11 3h1v1h-1zM12 3h1v1h-1zM14 3h1v1h-1zM16 3h1v1h-1zM19 3h1v1h-1zM22 3h1v1h-1zM23 3h1v1h-1zM24 3h1v1h-1zM25 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM34 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM14 4h1v1h-1zM17 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM25 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM30 4h1v1h-1zM31 4h1v1h-1zM32 4h1v1h-1zM34 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM15 5h1v1h-1zM16 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM23 5h1v1h-1zM25 5h1v1h-1zM28 5h1v1h-1zM30 5h1v1h-1zM31 5h1v1h-1zM32 5h1v1h-1zM34 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM11 6h1v1h-1zM13 6h1v1h-1zM17 6h1v1h-1zM19 6h1v1h-1zM21 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM34 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM12 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM17 7h1v1h-1zM22 7h1v1h-1zM23 7h1v1h-1zM25 7h1v1h-1zM28 7h1v1h-1zM34 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM29 8h1v1h-1zM30 8h1v1h-1zM31 8h1v1h-1zM32 8h1v1h-1zM33 8h1v1h-1zM34 8h1v1h-1zM10 9h1v1h-1zM11 9h1v1h-1zM13 9h1v1h-1zM16 9h1v1h-1zM19 9h1v1h-1zM20 9h1v1h-1zM21 9h1v1h-1zM22 9h1v1h-1zM23 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM3 10h1v1h-1zM5 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM11 10h1v1h-1zM12 10h1v1h-1zM15 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM23 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM29 10h1v1h-1zM31 10h1v1h-1zM32 10h1v1h-1zM34 10h1v1h-1zM2 11h1v1h-1zM4 11h1v1h-1zM10 11h1v1h-1zM13 11h1v1h-1zM16 11h1v1h-1zM17 11h1v1h-1zM18 11h1v1h-1zM22 11h1v1h-1zM26 11h1v1h-1zM27 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM33 11h1v1h-1zM34 11h1v1h-1zM4 12h1v1h-1zM5 12h1v1h-1zM8 12h1v1h-1zM11 12h1v1h-1zM13 12h1v1h-1zM14 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM23 12h1v1h-1zM24 12h1v1h-1zM27 12h1v1h-1zM28 12h1v1h-1zM29 12h1v1h-1zM30 12h1v1h-1zM32 12h1v1h-1zM34 12h1v1h-1zM4 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM12 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM16 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM21 13h1v1h-1zM26 13h1v1h-1zM27 13h1v1h-1zM30 13h1v1h-1zM31 13h1v1h-1zM33 13h1v1h-1zM4 14h1v1h-1zM5 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM9 14h1v1h-1zM10 14h1v1h-1zM11 14h1v1h-1zM12 14h1v1h-1zM13 14h1v1h-1zM15 14h1v1h-1zM17 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM28 14h1v1h-1zM31 14h1v1h-1zM33 14h1v1h-1zM5 15h1v1h-1zM6 15h1v1h-1zM12 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM19 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM28 15h1v1h-1zM30 15h1v1h-1zM33 15h1v1h-1zM34 15h1v1h-1zM2 16h1v1h-1zM4 16h1v1h-1zM5 16h1v1h-1zM7 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM14 16h1v1h-1zM18 16h1v1h-1zM22 16h1v1h-1zM25 16h1v1h-1zM27 16h1v1h-1zM28 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM33 16h1v1h-1zM2 17h1v1h-1zM4 17h1v1h-1zM5 17h1v1h-1zM6 17h1v1h-1zM9 17h1v1h-1zM10 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM14 17h1v1h-1zM15 17h1v1h-1zM19 17h1v1h-1zM21 17h1v1h-1zM23 17h1v1h-1zM24 17h1v1h-1zM26 17h1v1h-1zM28 17h1v1h-1zM33 17h1v1h-1zM3 18h1v1h-1zM4 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM10 18h1v1h-1zM11 18h1v1h-1zM12 18h1v1h-1zM13 18h1v1h-1zM15 18h1v1h-1zM17 18h1v1h-1zM18 18h1v1h-1zM19 18h1v1h-1zM21 18h1v1h-1zM22 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM26 18h1v1h-1zM28 18h1v1h-1zM30 18h1v1h-1zM33 18h1v1h-1zM2 19h1v1h-1zM3 19h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM9 19h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM17 19h1v1h-1zM20 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM27 19h1v1h-1zM29 19h1v1h-1zM31 19h1v1h-1zM33 19h1v1h-1zM3 20h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM8 20h1v1h-1zM11 20h1v1h-1zM14 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM22 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM32 20h1v1h-1zM34 20h1v1h-1zM2 21h1v1h-1zM4 21h1v1h-1zM6 21h1v1h-1zM7 21h1v1h-1zM9 21h1v1h-1zM10 21h1v1h-1zM11 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM19 21h1v1h-1zM22 21h1v1h-1zM23 21h1v1h-1zM28 21h1v1h-1zM29 21h1v1h-1zM34 21h1v1h-1zM2 22h1v1h-1zM4 22h1v1h-1zM6 22h1v1h-1zM7 22h1v1h-1zM8 22h1v1h-1zM9 22h1v1h-1zM12 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM24 22h1v1h-1zM25 22h1v1h-1zM26 22h1v1h-1zM27 22h1v1h-1zM29 22h1v1h-1zM33 22h1v1h-1zM34 22h1v1h-1zM3 23h1v1h-1zM5 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM27 23h1v1h-1zM28 23h1v1h-1zM31 23h1v1h-1zM32 23h1v1h-1zM33 23h1v1h-1zM34 23h1v1h-1zM2 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM13 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM20 24h1v1h-1zM22 24h1v1h-1zM24 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM34 24h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM6 25h1v1h-1zM11 25h1v1h-1zM12 25h1v1h-1zM13 25h1v1h-1zM16 25h1v1h-1zM20 25h1v1h-1zM23 25h1v1h-1zM24 25h1v1h-1zM25 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM30 25h1v1h-1zM31 25h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM7 26h1v1h-1zM8 26h1v1h-1zM14 26h1v1h-1zM16 26h1v1h-1zM18 26h1v1h-1zM20 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM23 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM27 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM31 26h1v1h-1zM34 26h1v1h-1zM10 27h1v1h-1zM13 27h1v1h-1zM19 27h1v1h-1zM21 27h1v1h-1zM22 27h1v1h-1zM24 27h1v1h-1zM26 27h1v1h-1zM30 27h1v1h-1zM31 27h1v1h-1zM34 27h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM22 28h1v1h-1zM23 28h1v1h-1zM26 28h1v1h-1zM28 28h1v1h-1zM30 28h1v1h-1zM31 28h1v1h-1zM32 28h1v1h-1zM33 28h1v1h-1zM2 29h1v1h-1zM8 29h1v1h-1zM10 29h1v1h-1zM15 29h1v1h-1zM18 29h1v1h-1zM19 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM26 29h1v1h-1zM30 29h1v1h-1zM34 29h1v1h-1zM2 30h1v1h-1zM4 30h1v1h-1zM5 30h1v1h-1zM6 30h1v1h-1zM8 30h1v1h-1zM12 30h1v1h-1zM13 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM16 30h1v1h-1zM18 30h1v1h-1zM19 30h1v1h-1zM24 30h1v1h-1zM26 30h1v1h-1zM27 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM31 30h1v1h-1zM34 30h1v1h-1zM2 31h1v1h-1zM4 31h1v1h-1zM5 31h1v1h-1zM6 31h1v1h-1zM8 31h1v1h-1zM10 31h1v1h-1zM12 31h1v1h-1zM14 31h1v1h-1zM15 31h1v1h-1zM21 31h1v1h-1zM22 31h1v1h-1zM23 31h1v1h-1zM25 31h1v1h-1zM28 31h1v1h-1zM30 31h1v1h-1zM31 31h1v1h-1zM33 31h1v1h-1zM2 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM13 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM18 32h1v1h-1zM20 32h1v1h-1zM25 32h1v1h-1zM30 32h1v1h-1zM32 32h1v1h-1zM34 32h1v1h-1zM2 33h1v1h-1zM8 33h1v1h-1zM10 33h1v1h-1zM11 33h1v1h-1zM12 33h1v1h-1zM14 33h1v1h-1zM18 33h1v1h-1zM20 33h1v1h-1zM23 33h1v1h-1zM24 33h1v1h-1zM25 33h1v1h-1zM26 33h1v1h-1zM28 33h1v1h-1zM2 34h1v1h-1zM3 34h1v1h-1zM4 34h1v1h-1zM5 34h1v1h-1zM6 34h1v1h-1zM7 34h1v1h-1zM8 34h1v1h-1zM12 34h1v1h-1zM13 34h1v1h-1zM14 34h1v1h-1zM16 34h1v1h-1zM18 34h1v1h-1zM19 34h1v1h-1zM23 34h1v1h-1zM24 34h1v1h-1zM26 34h1v1h-1zM27 34h1v1h-1zM30 34h1v1h-1zM31 34h1v1h-1zM33 34h1v1h-1z" fill="#141210"/></svg><span>Scan to view the portfolio.</span></div>
+    </div>
+  </aside>
+  <main class="main">
+    <h1 class="nm">Amr Ahmed Hamed</h1>
+    <div class="rl">Graphic Designer<i></i>Video Editor</div>
+    <p class="sum">Graphic designer and video editor from Mansoura, designing since 2020. He creates social media ads, posters, book covers and YouTube thumbnails, and handles design for 3 to 5 brands or clients at the same time. He currently runs advertising and media at Mohamed Fikry Agencies.</p>
+
+    <h2 class="mh">Experience</h2>
+    <div class="it"><h3>Advertising and media lead, Mohamed Fikry Agencies</h3><time>Current</time><p>An air-conditioning and water-filter company in Mansoura. Social media ads for brands including Haier and Iceberg, and the company’s promotional video.</p></div>
+    <div class="it"><h3>Media lead, “Beshababha” campaign</h3><time>2025</time></div>
+    <div class="it"><h3>Graphic designer</h3><time>Since 2020</time><p>Posters, banners, book and workbook covers and YouTube thumbnails for teachers, learning centres, print shops, companies and social media pages and channels; print and packaging files, including die-lines.</p></div>
+    <div class="it"><h3>Graphic design course instructor</h3><time>2023</time><p>A one-month course for more than 150 students.</p></div>
+    <div class="it"><h3>Marketing and advertising</h3><time>About 4 years</time><p>Work at a marketing and advertising company, including Facebook paid ads.</p></div>
+
+    <h2 class="mh">Student leadership</h2>
+    <div class="it"><h3>President, Samannoud Technological University student union</h3><time>2022 – 2026</time><p>Started as secretary of the scientific and technology committee. Organised his class’s graduation ceremony and was on the organising team of the first Technological Universities Youth Week.</p></div>
+
+    <h2 class="mh">Education</h2>
+    <div class="it"><h3>Samannoud Technological University, Faculty of Industry and Energy Technology</h3><time>2026</time><p>Operation and maintenance of spinning and weaving machines. First graduating class, 30 July 2026.</p></div>
+    <div class="it"><h3>National Training Academy, programme for student union presidents</h3><time>2023</time></div>
+
+    <h2 class="mh">Activities and programmes</h2>
+    <ul class="acts">
+      <li>Member of Enactus STU (2025)</li>
+      <li>Hult Prize OnCampus organising committee, STU (2024/25)</li>
+      <li>NASA Space Apps Challenge (2024)</li>
+      <li>Student union leaders forum, Leaders Preparation Institute (2025)</li>
+      <li>E-Club bootcamp “From Idea to Startup” (2025)</li>
+      <li>“Masar” programme, Bibliotheca Alexandrina and Hayah Karima (2024)</li>
+      <li>“Mishwari” programme, UNICEF and Ministry of Youth (2023)</li>
+      <li>STU Got Talent (2022)</li>
+    </ul>
+
+    <h2 class="mh">Selected work</h2>
+    <div class="work"><span>Documentary thumbnails</span><span>Air-conditioner ads</span><span>Bee Crepe</span><span>Eid greetings for clients</span><span>Teacher posters</span><span>Book and workbook covers</span><span>Global Entrepreneurship Week</span></div>
+    <p class="foot">Full portfolio: <a href="https://amr-ahmed-design.github.io/">amr-ahmed-design.github.io</a></p>
+  </main>
+</article>
+
+<script>
+{
+const ar=document.getElementById('cv-ar'),en=document.getElementById('cv-en'),h=document.documentElement;
+const UI={ar:{lang:'English',print:'حفظ PDF / طباعة',back:'→ البورتفوليو',hint:'لحفظها PDF: اضغط «حفظ PDF / طباعة»، ثم اختر «Save as PDF» كوجهة للطباعة.',title:'عمرو أحمد | السيرة الذاتية'},
+ en:{lang:'العربية',print:'Save PDF / Print',back:'← Portfolio',hint:'To save as PDF: press “Save PDF / Print”, then choose “Save as PDF” as the destination.',title:'Amr Ahmed | CV'}};
+let lang='ar';
+try{const q=new URLSearchParams(location.search).get('lang');if(q==='en'||q==='ar')lang=q;else if(localStorage.getItem('amr-lang')==='en')lang='en'}catch(e){}
+const apply=()=>{const u=UI[lang];ar.hidden=lang!=='ar';en.hidden=lang!=='en';h.lang=lang;h.dir=lang==='ar'?'rtl':'ltr';
+ document.getElementById('lang').textContent=u.lang;document.getElementById('print').textContent=u.print;document.getElementById('back').textContent=u.back;document.getElementById('hint').textContent=u.hint;document.title=u.title};
+document.getElementById('lang').addEventListener('click',()=>{lang=lang==='ar'?'en':'ar';try{localStorage.setItem('amr-lang',lang)}catch(e){}apply()});
+document.getElementById('print').addEventListener('click',()=>{try{window.print()}catch(e){}});
+apply();
+}
+</script>
+</body>
+</html>
